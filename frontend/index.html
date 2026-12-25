@@ -1,0 +1,148 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eco-Track | Protect Our Water</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Leaflet map CSS -->
+    <link
+        rel="stylesheet"
+        href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    >
+</head>
+
+<body>
+
+<header class="header">
+    <div class="container nav">
+        <h1 class="logo">🌍 Eco-Track</h1>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#report">Report Pollution</a>
+            <a href="#map-section">Map</a>
+            <a href="admin.html">Admin</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h2>Protect Our Environment</h2>
+            <p>
+                Help protect rivers, lakes and ecosystems.
+                Report pollution and support a cleaner future.
+            </p>
+            <a href="#report" class="btn">Report an Issue</a>
+        </div>
+    </section>
+
+    <section class="container section" id="about">
+        <h2>About Eco-Track</h2>
+        <p>
+            Eco-Track is a community reporting platform that helps
+            people share observations about water pollution and
+            environmental problems.
+        </p>
+
+        <div class="features">
+            <article class="feature-card">
+                <h3>💧 Water Protection</h3>
+                <p>Report unusual water conditions in your community.</p>
+            </article>
+
+            <article class="feature-card">
+                <h3>📍 Location Tracking</h3>
+                <p>Show where environmental observations were made.</p>
+            </article>
+
+            <article class="feature-card">
+                <h3>🌱 Environmental Awareness</h3>
+                <p>Encourage communities to care for nature.</p>
+            </article>
+        </div>
+    </section>
+
+    <section class="section report-section" id="report">
+        <div class="container">
+            <h2>Report Water Pollution</h2>
+            <p>Share what you observed. Do not touch or collect unknown water.</p>
+
+            <form id="reportForm" class="report-form">
+                <label for="name">Your name (optional)</label>
+                <input type="text" id="name" name="name"
+                       placeholder="Enter your name">
+
+                <label for="location">Location</label>
+                <input type="text" id="location" name="location"
+                       placeholder="River, lake or area name" required>
+
+                <label for="pollutionType">Type of observation</label>
+                <select id="pollutionType" name="pollutionType" required>
+                    <option value="">Choose an option</option>
+                    <option value="Plastic waste">Plastic waste</option>
+                    <option value="Unusual water color">Unusual water color</option>
+                    <option value="Waste discharge">Waste discharge</option>
+                    <option value="Dead fish">Dead fish observed</option>
+                    <option value="Other">Other</option>
+                </select>
+
+                <label for="description">Description</label>
+                <textarea id="description" name="description"
+                          placeholder="Describe what you observed..."
+                          required></textarea>
+
+                <label for="photo">Photo (optional)</label>
+                <input type="file" id="photo" name="photo"
+                       accept="image/*">
+
+                <button type="button" id="locationBtn" class="btn secondary">
+                    Use My Location
+                </button>
+
+                <p id="locationStatus" class="status"></p>
+
+                <input type="hidden" id="latitude" name="latitude">
+                <input type="hidden" id="longitude" name="longitude">
+
+                <button type="submit" class="btn">
+                    Submit Report
+                </button>
+
+                <p id="formMessage" class="status" aria-live="polite"></p>
+            </form>
+        </div>
+    </section>
+
+    <section class="container section" id="map-section">
+        <h2>Pollution Observation Map</h2>
+        <p>Explore reports submitted by the community.</p>
+        <div id="map"></div>
+    </section>
+
+    <section class="container section">
+        <h2>Why Environmental Reporting Matters</h2>
+        <p>
+            Community observations can help identify areas that may
+            need further investigation by environmental authorities.
+            Reports are observations, not scientific confirmation
+            of water contamination.
+        </p>
+    </section>
+</main>
+
+<footer class="footer">
+    <p>© 2026 Eco-Track | Protect Nature, Protect Life 🌱</p>
+</footer>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="js/main.js"></script>
+
+</body>
+</html>

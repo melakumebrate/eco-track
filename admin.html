@@ -1,0 +1,37 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eco-Track Admin</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="container nav">
+        <h1>Eco-Track Admin</h1>
+        <nav>
+            <a href="index.html">Main Website</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container section">
+    <h2>Manage Reports</h2>
+
+    <label for="adminToken">Admin token</label>
+    <input id="adminToken" type="password"
+           placeholder="Enter admin token">
+
+    <button class="btn" id="loadButton">Load Reports</button>
+
+    <p id="adminMessage" class="status" aria-live="polite"></p>
+
+    <div id="reportsList"></div>
+</main>
+
+<script src="js/admin.js"></script>
+</body>
+</html>
