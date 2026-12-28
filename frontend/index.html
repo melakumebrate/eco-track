@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -120,11 +119,90 @@
         </div>
     </section>
 
-    <section class="container section" id="map-section">
-        <h2>Pollution Observation Map</h2>
-        <p>Explore reports submitted by the community.</p>
+    
+<section class="ethiopia-map-section" id="map-section">
+    <div class="container">
+
+        <div class="map-heading">
+            <span class="map-tag">ECO-TRACK LOCATION SYSTEM</span>
+            <h2>Explore Ethiopia</h2>
+            <p>
+                Explore towns, cities, roads and environmental
+                observations across Ethiopia.
+            </p>
+        </div>
+
+        <div class="map-tools">
+
+            <div class="map-search">
+                <label for="placeSearch">Find a town or location</label>
+                <div class="search-row">
+                    <input
+                        id="placeSearch"
+                        type="text"
+                        placeholder="Example: Addis Ababa, Hawassa..."
+                    >
+                    <button id="searchPlace" type="button">
+                        Search
+                    </button>
+                </div>
+            </div>
+
+            <div class="direction-box">
+                <h3>Get Directions</h3>
+
+                <label for="startPlace">Starting point</label>
+                <input
+                    id="startPlace"
+                    type="text"
+                    placeholder="Example: Addis Ababa"
+                >
+
+                <label for="endPlace">Destination</label>
+                <input
+                    id="endPlace"
+                    type="text"
+                    placeholder="Example: Adama"
+                >
+
+                <button id="getDirections" type="button">
+                    Get Route
+                </button>
+
+                <button id="clearRoute" type="button" class="clear-btn">
+                    Clear Route
+                </button>
+
+                <p id="routeMessage" aria-live="polite"></p>
+                <div id="directionsList"></div>
+            </div>
+
+        </div>
+
+        <div class="map-actions">
+            <button id="showEthiopia" type="button">
+                🇪🇹 Show Ethiopia
+            </button>
+
+            <button id="myLocation" type="button">
+                📍 My Location
+            </button>
+
+            <button id="selectMapLocation" type="button">
+                Select Report Location
+            </button>
+        </div>
+
         <div id="map"></div>
-    </section>
+
+        <p class="map-note">
+            Map data © OpenStreetMap contributors.
+            Routes depend on available road data.
+        </p>
+
+    </div>
+</section>
+
 
     <section class="container section">
         <h2>Why Environmental Reporting Matters</h2>
